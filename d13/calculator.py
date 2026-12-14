@@ -1,4 +1,4 @@
-def info():
+def getnumbers():
     a=int(input("Enter first number: "))
     b=int(input("Enter second number: "))
     return a,b
@@ -22,16 +22,16 @@ choice=int(input("enter you choice:"))
 
 match choice:
     case 1:
-        a,b=info()
+        a,b=getnumbers()
         print("The addition of",a,"and",b,"is",add(a,b))
     case 2:
-        a,b=info()
+        a,b=getnumbers()
         print("The substraction of",a,"and",b,"is",sub(a,b))
     case 3:
-        a,b=info()
+        a,b=getnumbers()
         print("The multiplication of",a,"and",b,"is",multiply(a,b))
     case 4:
-        a,b=info()
+        a,b=getnumbers()
         print("The division of",a,"and",b,"is",division(a,b))
     case _:
         print("Invalid choice")
