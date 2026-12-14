@@ -9,6 +9,8 @@ def sub(a,b):
 def multiply(a,b):
     return a*b
 def division(a,b):
+    if b==0:
+        return "not possible!!"
     return a/b
 
 print("SIMPLE CALCULATOR")
